@@ -1,0 +1,113 @@
+.header {
+    position: sticky;
+    top: 0;
+    background-color: var(--white);
+    border-bottom: 1px solid var(--border-light);
+    z-index: 1000;
+    padding: 1.25rem 0;
+}
+
+.container {
+    max-width: var(--max-width);
+    margin: 0 auto;
+    padding: 0 2rem;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.logo {
+    display: flex;
+    align-items: center;
+}
+
+.logoText {
+    font-family: var(--font-heading);
+    font-size: 1.5rem;
+    font-weight: 600;
+    color: var(--charcoal-dark);
+    letter-spacing: -0.02em;
+}
+
+.nav {
+    display: flex;
+    gap: 2.5rem;
+    align-items: center;
+}
+
+.nav a {
+    font-size: 0.95rem;
+    font-weight: 500;
+    color: var(--text-gray);
+    transition: var(--transition-fast);
+    position: relative;
+}
+
+.nav a:hover {
+    color: var(--charcoal-dark);
+}
+
+.nav a::after {
+    content: '';
+    position: absolute;
+    bottom: -4px;
+    left: 0;
+    width: 0;
+    height: 2px;
+    background-color: var(--sage-green);
+    transition: width var(--transition-fast);
+}
+
+.nav a:hover::after {
+    width: 100%;
+}
+
+.authButtons {
+    display: flex;
+    gap: 1rem;
+    align-items: center;
+}
+
+.loginButton {
+    font-size: 0.95rem;
+    font-weight: 500;
+    color: var(--charcoal-dark);
+    padding: 0.5rem 1.25rem;
+    border-radius: 8px;
+    transition: var(--transition-fast);
+}
+
+.loginButton:hover {
+    background-color: var(--off-white);
+}
+
+.signupButton {
+    font-size: 0.95rem;
+    font-weight: 500;
+    color: var(--white);
+    background-color: var(--sage-green);
+    padding: 0.625rem 1.5rem;
+    border-radius: 8px;
+    transition: var(--transition-fast);
+}
+
+.signupButton:hover {
+    background-color: var(--sage-dark);
+    transform: translateY(-1px);
+}
+
+@media (max-width: 768px) {
+    .nav {
+        display: none;
+    }
+
+    .authButtons {
+        gap: 0.5rem;
+    }
+
+    .loginButton,
+    .signupButton {
+        font-size: 0.875rem;
+        padding: 0.5rem 1rem;
+    }
+}

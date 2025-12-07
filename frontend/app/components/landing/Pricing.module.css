@@ -1,0 +1,100 @@
+.section {
+    padding: 6rem 2rem;
+    background-color: var(--white);
+}
+
+.container {
+    max-width: var(--max-width);
+    margin: 0 auto;
+}
+
+.plansGrid {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 2rem;
+    max-width: 1000px;
+    margin: 0 auto;
+}
+
+.planCard {
+    padding: 3rem 2.5rem;
+    border: 1px solid var(--border-light);
+    border-radius: var(--radius-lg);
+    background-color: var(--white);
+    transition: var(--transition-normal);
+}
+
+.planCard:hover {
+    transform: translateY(-4px);
+    box-shadow: 0 8px 24px rgba(0, 0, 0, 0.08);
+}
+
+.proPlan {
+    border: 2px solid var(--sage-green);
+    background-color: var(--cream);
+}
+
+.planName {
+    font-family: var(--font-heading);
+    font-size: 1.75rem;
+    font-weight: 500;
+    color: var(--charcoal-dark);
+    margin-bottom: 2rem;
+    text-align: center;
+}
+
+.featureList {
+    list-style: none;
+    padding: 0;
+    margin: 0 0 2rem 0;
+}
+
+.feature {
+    display: flex;
+    align-items: flex-start;
+    gap: 0.75rem;
+    padding: 0.875rem 0;
+    font-size: 0.95rem;
+    color: var(--text-gray);
+    line-height: 1.6;
+}
+
+.checkmark {
+    color: var(--sage-green);
+    font-weight: 600;
+    font-size: 1.1rem;
+    flex-shrink: 0;
+}
+
+.upgradeButton {
+    width: 100%;
+    background-color: var(--sage-green);
+    color: var(--white);
+    padding: 1rem 2rem;
+    border-radius: var(--radius-lg);
+    font-weight: 600;
+    font-size: 1rem;
+    transition: var(--transition-normal);
+    border: none;
+    margin-top: 1rem;
+}
+
+.upgradeButton:hover {
+    background-color: var(--sage-green-dark);
+    transform: translateY(-2px);
+    box-shadow: 0 4px 12px rgba(164, 180, 148, 0.3);
+}
+
+@media (max-width: 768px) {
+    .section {
+        padding: 4rem 1.5rem;
+    }
+
+    .plansGrid {
+        grid-template-columns: 1fr;
+    }
+
+    .planCard {
+        padding: 2rem 1.5rem;
+    }
+}
