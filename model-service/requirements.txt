@@ -1,0 +1,13 @@
+torch
+diffusers[torch]
+transformers
+accelerate
+safetensors
+fastapi
+uvicorn[standard]
+pillow
+requests
+httpx
+openai
+python-dotenv
+
