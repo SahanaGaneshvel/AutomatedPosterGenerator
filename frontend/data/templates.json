@@ -1,0 +1,148 @@
+{
+    "categories": [
+        "All Templates",
+        "Event / Webinar"
+    ],
+    "templates": [
+        {
+            "id": "figma-poster-4",
+            "name": "Modern Event Poster",
+            "category": "Event / Webinar",
+            "colors": {
+                "background": "#FFFFFF",
+                "text": "#111111",
+                "accent": "#4F46E5",
+                "accent2": "#EC4899"
+            },
+            "fonts": {
+                "header": "Inter",
+                "body": "Inter"
+            },
+            "grid": "Figma-based layout",
+            "aspectRatio": "4:5",
+            "description": "Clean and modern event poster with bold typography and vibrant accent colors.",
+            "blocks": [],
+            "renderLogic": "Static Figma layout used as base image"
+        },
+        {
+            "id": "figma-poster-5",
+            "name": "Professional Conference Poster",
+            "category": "Event / Webinar",
+            "colors": {
+                "background": "#FFFFFF",
+                "text": "#111111",
+                "accent": "#0EA5E9",
+                "accent2": "#F97316"
+            },
+            "fonts": {
+                "header": "Inter",
+                "body": "Inter"
+            },
+            "grid": "Figma-based layout",
+            "aspectRatio": "4:5",
+            "description": "Professional design ideal for conferences and corporate events.",
+            "blocks": [],
+            "renderLogic": "Static Figma layout used as base image"
+        },
+        {
+            "id": "figma-poster-6",
+            "name": "Creative Workshop Poster",
+            "category": "Event / Webinar",
+            "colors": {
+                "background": "#FFFFFF",
+                "text": "#111111",
+                "accent": "#22C55E",
+                "accent2": "#6366F1"
+            },
+            "fonts": {
+                "header": "Inter",
+                "body": "Inter"
+            },
+            "grid": "Figma-based layout",
+            "aspectRatio": "4:5",
+            "description": "Fresh and creative design perfect for workshops and training sessions.",
+            "blocks": [],
+            "renderLogic": "Static Figma layout used as base image"
+        },
+        {
+            "id": "figma-poster-7",
+            "name": "Vibrant Speaker Series Poster",
+            "category": "Event / Webinar",
+            "colors": {
+                "background": "#FFFFFF",
+                "text": "#111111",
+                "accent": "#A855F7",
+                "accent2": "#F97316"
+            },
+            "fonts": {
+                "header": "Inter",
+                "body": "Inter"
+            },
+            "grid": "Figma-based layout",
+            "aspectRatio": "4:5",
+            "description": "Eye-catching design for speaker series and guest lectures.",
+            "blocks": [],
+            "renderLogic": "Static Figma layout used as base image"
+        },
+        {
+            "id": "figma-poster-8",
+            "name": "Dynamic Webinar Poster",
+            "category": "Event / Webinar",
+            "colors": {
+                "background": "#FFFFFF",
+                "text": "#111111",
+                "accent": "#F97316",
+                "accent2": "#22C55E"
+            },
+            "fonts": {
+                "header": "Inter",
+                "body": "Inter"
+            },
+            "grid": "Figma-based layout",
+            "aspectRatio": "4:5",
+            "description": "Dynamic and engaging design for online webinars and virtual events.",
+            "blocks": [],
+            "renderLogic": "Static Figma layout used as base image"
+        },
+        {
+            "id": "figma-poster-9",
+            "name": "Elegant Seminar Poster",
+            "category": "Event / Webinar",
+            "colors": {
+                "background": "#FFFFFF",
+                "text": "#111111",
+                "accent": "#EC4899",
+                "accent2": "#22C55E"
+            },
+            "fonts": {
+                "header": "Inter",
+                "body": "Inter"
+            },
+            "grid": "Figma-based layout",
+            "aspectRatio": "4:5",
+            "description": "Elegant and sophisticated poster for seminars and academic events.",
+            "blocks": [],
+            "renderLogic": "Static Figma layout used as base image"
+        },
+        {
+            "id": "figma-poster-10",
+            "name": "Bold Launch Event Poster",
+            "category": "Event / Webinar",
+            "colors": {
+                "background": "#FFFFFF",
+                "text": "#111111",
+                "accent": "#06B6D4",
+                "accent2": "#FACC15"
+            },
+            "fonts": {
+                "header": "Inter",
+                "body": "Inter"
+            },
+            "grid": "Figma-based layout",
+            "aspectRatio": "4:5",
+            "description": "Bold and modern poster perfect for product launches and announcements.",
+            "blocks": [],
+            "renderLogic": "Static Figma layout used as base image"
+        }
+    ]
+}

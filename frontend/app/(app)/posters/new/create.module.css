@@ -1,0 +1,348 @@
+.container {
+    min-height: 100vh;
+    background: linear-gradient(135deg, #f0f4f1 0%, #e8f0ea 100%);
+}
+
+.header {
+    background: white;
+    padding: 1.5rem 2rem;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.05);
+}
+
+.backLink {
+    display: flex;
+    align-items: center;
+    gap: 0.5rem;
+    color: #4b5563;
+    text-decoration: none;
+    font-weight: 500;
+    transition: color 0.3s ease;
+}
+
+.backLink:hover {
+    color: #7c9885;
+}
+
+.logo {
+    font-size: 1.75rem;
+    font-weight: 700;
+    color: #7c9885;
+    margin: 0;
+}
+
+.progressContainer {
+    max-width: 800px;
+    margin: 2rem auto 0;
+    padding: 0 2rem;
+}
+
+.progressBar {
+    width: 100%;
+    height: 8px;
+    background: rgba(255, 255, 255, 0.5);
+    border-radius: 10px;
+    overflow: hidden;
+    margin-bottom: 0.75rem;
+}
+
+.progressFill {
+    height: 100%;
+    background: linear-gradient(90deg, #7c9885 0%, #5a7a63 100%);
+    border-radius: 10px;
+    transition: width 0.4s ease;
+}
+
+.progressText {
+    text-align: center;
+    font-size: 0.875rem;
+    color: #4b5563;
+    font-weight: 500;
+    margin: 0;
+}
+
+.main {
+    max-width: 800px;
+    margin: 2rem auto;
+    padding: 0 2rem 4rem;
+}
+
+.templateBadge {
+    background: white;
+    border-radius: 12px;
+    padding: 1rem 1.5rem;
+    margin-bottom: 1.5rem;
+    display: flex;
+    align-items: center;
+    gap: 0.75rem;
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.05);
+    border: 1px solid #e5e7eb;
+}
+
+.templateBadge span {
+    color: #6b7280;
+    font-size: 0.875rem;
+}
+
+.templateBadge strong {
+    color: #7c9885;
+    font-size: 0.95rem;
+    font-weight: 600;
+}
+
+.formCard {
+    background: white;
+    border-radius: 16px;
+    padding: 3rem;
+    box-shadow: 0 4px 20px rgba(0, 0, 0, 0.08);
+    animation: fadeIn 0.4s ease;
+}
+
+@keyframes fadeIn {
+    from {
+        opacity: 0;
+        transform: translateY(10px);
+    }
+
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+.step {
+    animation: slideIn 0.3s ease;
+}
+
+@keyframes slideIn {
+    from {
+        opacity: 0;
+        transform: translateX(20px);
+    }
+
+    to {
+        opacity: 1;
+        transform: translateX(0);
+    }
+}
+
+.stepTitle {
+    font-size: 1.75rem;
+    font-weight: 700;
+    color: #1a1a1a;
+    margin: 0 0 0.5rem 0;
+}
+
+.stepDescription {
+    font-size: 1rem;
+    color: #6b7280;
+    margin: 0 0 2rem 0;
+    line-height: 1.6;
+}
+
+.formGroup {
+    margin-bottom: 1.5rem;
+}
+
+.formGroup label {
+    display: block;
+    font-size: 0.95rem;
+    font-weight: 600;
+    color: #1a1a1a;
+    margin-bottom: 0.5rem;
+}
+
+.formGroup input,
+.formGroup textarea {
+    width: 100%;
+    padding: 0.75rem 1rem;
+    border: 2px solid #e5e7eb;
+    border-radius: 10px;
+    font-size: 0.95rem;
+    transition: all 0.3s ease;
+    font-family: inherit;
+}
+
+.formGroup input:focus,
+.formGroup textarea:focus {
+    outline: none;
+    border-color: #7c9885;
+    box-shadow: 0 0 0 3px rgba(124, 152, 133, 0.1);
+}
+
+.formGroup textarea {
+    resize: vertical;
+    min-height: 100px;
+}
+
+.formRow {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 1rem;
+}
+
+.orientationGrid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 1rem;
+    margin-top: 1rem;
+}
+
+.orientationBtn {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 0.75rem;
+    padding: 1.5rem 1rem;
+    background: white;
+    border: 2px solid #e5e7eb;
+    border-radius: 12px;
+    cursor: pointer;
+    transition: all 0.3s ease;
+}
+
+.orientationBtn:hover {
+    border-color: #7c9885;
+    transform: translateY(-2px);
+    box-shadow: 0 4px 12px rgba(124, 152, 133, 0.15);
+}
+
+.orientationBtn.active {
+    border-color: #7c9885;
+    background: #f0f4f1;
+    box-shadow: 0 4px 12px rgba(124, 152, 133, 0.2);
+}
+
+.orientationBtn svg {
+    color: #7c9885;
+}
+
+.orientationBtn span {
+    font-size: 0.875rem;
+    font-weight: 600;
+    color: #4b5563;
+}
+
+.formatOptions {
+    display: flex;
+    flex-direction: column;
+    gap: 1rem;
+}
+
+.checkboxLabel {
+    display: flex;
+    align-items: flex-start;
+    gap: 1rem;
+    padding: 1.25rem;
+    background: #fafafa;
+    border: 2px solid #e5e7eb;
+    border-radius: 12px;
+    cursor: pointer;
+    transition: all 0.3s ease;
+}
+
+.checkboxLabel:hover {
+    border-color: #7c9885;
+    background: #f0f4f1;
+}
+
+.checkboxLabel input[type="checkbox"] {
+    width: 20px;
+    height: 20px;
+    margin-top: 0.25rem;
+    cursor: pointer;
+    accent-color: #7c9885;
+}
+
+.checkboxContent {
+    display: flex;
+    gap: 1rem;
+    flex: 1;
+}
+
+.checkboxIcon {
+    color: #7c9885;
+}
+
+.checkboxContent strong {
+    display: block;
+    font-size: 1rem;
+    color: #1a1a1a;
+    margin-bottom: 0.25rem;
+}
+
+.checkboxContent p {
+    font-size: 0.875rem;
+    color: #6b7280;
+    margin: 0;
+}
+
+.navigation {
+    display: flex;
+    justify-content: space-between;
+    gap: 1rem;
+    margin-top: 3rem;
+    padding-top: 2rem;
+    border-top: 2px solid #f3f4f6;
+}
+
+.btnPrimary,
+.btnSecondary {
+    display: flex;
+    align-items: center;
+    gap: 0.5rem;
+    padding: 0.875rem 1.75rem;
+    border-radius: 10px;
+    font-size: 1rem;
+    font-weight: 600;
+    cursor: pointer;
+    transition: all 0.3s ease;
+    border: none;
+}
+
+.btnPrimary {
+    background: linear-gradient(135deg, #7c9885 0%, #5a7a63 100%);
+    color: white;
+    margin-left: auto;
+}
+
+.btnPrimary:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 6px 20px rgba(124, 152, 133, 0.3);
+}
+
+.btnSecondary {
+    background: white;
+    color: #4b5563;
+    border: 2px solid #e5e7eb;
+}
+
+.btnSecondary:hover {
+    border-color: #7c9885;
+    color: #7c9885;
+}
+
+/* Responsive Design */
+@media (max-width: 768px) {
+    .formCard {
+        padding: 2rem 1.5rem;
+    }
+
+    .formRow {
+        grid-template-columns: 1fr;
+    }
+
+    .orientationGrid {
+        grid-template-columns: 1fr;
+    }
+
+    .navigation {
+        flex-direction: column;
+    }
+
+    .btnPrimary {
+        margin-left: 0;
+    }
+}

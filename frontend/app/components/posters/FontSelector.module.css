@@ -1,0 +1,105 @@
+.container {
+    margin-bottom: 1.5rem;
+}
+
+.label {
+    display: block;
+    font-size: 0.95rem;
+    font-weight: 600;
+    color: #1a1a1a;
+    margin-bottom: 0.5rem;
+}
+
+.selectWrapper {
+    position: relative;
+}
+
+.selectButton {
+    width: 100%;
+    padding: 0.75rem 1rem;
+    background: white;
+    border: 2px solid #e5e7eb;
+    border-radius: 10px;
+    font-size: 0.95rem;
+    cursor: pointer;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    transition: all 0.3s ease;
+}
+
+.selectButton:hover {
+    border-color: #7c9885;
+}
+
+.selectButton:focus {
+    outline: none;
+    border-color: #7c9885;
+    box-shadow: 0 0 0 3px rgba(124, 152, 133, 0.1);
+}
+
+.chevron {
+    transition: transform 0.3s ease;
+    color: #6b7280;
+}
+
+.chevronOpen {
+    transform: rotate(180deg);
+}
+
+.dropdown {
+    position: absolute;
+    top: calc(100% + 0.5rem);
+    left: 0;
+    right: 0;
+    background: white;
+    border: 2px solid #e5e7eb;
+    border-radius: 10px;
+    max-height: 300px;
+    overflow-y: auto;
+    z-index: 10;
+    box-shadow: 0 10px 25px rgba(0, 0, 0, 0.1);
+}
+
+.fontOption {
+    width: 100%;
+    padding: 0.75rem 1rem;
+    background: white;
+    border: none;
+    text-align: left;
+    cursor: pointer;
+    transition: background-color 0.2s ease;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    font-size: 0.95rem;
+}
+
+.fontOption:hover {
+    background: #f0f4f1;
+}
+
+.fontOption.selected {
+    background: #e8f0ea;
+    color: #7c9885;
+    font-weight: 600;
+}
+
+.fontOption svg {
+    color: #7c9885;
+}
+
+.preview {
+    margin-top: 1rem;
+    padding: 1rem;
+    background: #fafafa;
+    border-radius: 8px;
+    border: 1px solid #e5e7eb;
+}
+
+.preview p {
+    margin: 0;
+    font-size: 0.95rem;
+    color: #4b5563;
+    line-height: 1.6;
+}

@@ -1,0 +1,15 @@
+torch
+diffusers[torch]
+transformers
+accelerate
+safetensors
+fastapi
+uvicorn[standard]
+pillow
+pillow-heif
+requests
+httpx
+openai
+google-generativeai
+python-dotenv
+
